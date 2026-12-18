@@ -1,10 +1,10 @@
 v11.0
 - commands: 74
-* Updated all code to work with minecraft Java Edition spigot servers 26.4+
+* Updated all code to work with Minecraft Java Edition Spigot servers running 26.4
 
 v10.3
 - commands: 74
-* Added permission messages to certain commands that didnt have one.
+* Added permission messages to certain commands that didn't have one.
 
 V10.2
 - commands: 74
@@ -12,7 +12,7 @@ V10.2
 + Added /chatcolor command! Change the color of the chat!
 * Fixed time error
 * Changed file name to ServerDataFile.
-* Changed UpdateCheckerFile class to SeverData.
+* Changed UpdateCheckerFile class to ServerData.
 * Changed ArrayList to serverData.
 * Added sponsors to plugin.yml
 
@@ -24,21 +24,21 @@ v10.1
 
 v10.0
 - commands: 72
-+ Added /god command! Put any player into god mode! type again to turn off.
++ Added /god command! Put any player into god mode! Type again to turn it off.
 + Added /time server day or night! Now you can set the server time too!
-+ Added /tnt command! Spawn a primed tnt where your pointing.
-+ Added /freeze command! Freeze a player in their tracks! type again to unfreeze.
-+ Added /ride command! Ride any online player! type again to get off.
++ Added /tnt command! Spawn a primed TNT where you're pointing.
++ Added /freeze command! Freeze a player in their tracks! Type again to unfreeze.
++ Added /ride command! Ride any online player! Type again to get off.
 + Added /block command! Block any item, or mobs from spawning.
 + Added /unblock command! Unblock anything that was previously blocked.
-+ Now when typing /reload, there is a message for reloading ChatCommands.
-+ Added /blockhere command! Change the block your pointing at.
++ Now when typing /reload, there's a message for reloading ChatCommands.
++ Added /blockhere command! Change the block you're pointing at.
 * Fixed spawn glitch! Now after typing /setspawn, /spawn will teleport you 
 to the exact position you were previously in.
 * Changed messages in updateChecker
 * Added message for /time
 * Added message for /weather
-* Changed messages for /spawn, and /warp
+* Changed messages for /spawn and /warp
 * Changed message for /hat
 
 v9.9
@@ -65,24 +65,24 @@ v9.8
 
 v9.7
 - commands: 62
-+ Now when typing /info it will tell you how many blocks the player has broken.
-+ Now when typing /info it will tell you how many blocks the player has placed.
++ Now when typing /info, it will tell you how many blocks the player has broken.
++ Now when typing /info, it will tell you how many blocks the player has placed.
 * Changed code in /info. Still works the same.
-* Removed Log class. uses minecraft logger now.
+* Removed Log class. Uses Minecraft logger now.
 * Combined code for Join/Leave listeners.
-* Now when a player logs on for the first time, all fields in PlayerData file will be occupied.
+* Now when a player logs on for the first time, all fields in the PlayerData file will be occupied.
 * Changed ReadMe.txt
 
 v9.6 
 - commands: 62
-+ Now when typing /info it will tell you how many times the player has been kicked.
++ Now when typing /info, it will tell you how many times the player has been kicked.
 + Now when typing /info it will tell you when the player first joined the server.
 + Now when typing /info it will tell you when the player was last seen.
-+ Data for /info is now stored in a file, so you can check player info on offline players!!!
++ Data for /info is now stored in a file so you can check player info on offline players!!!
 * Organized files into folders.
 * Files were added.
 * A new file is created called PlayerData, which tracks data of players, starting when they first log on.
-* Changed alot of code in the main.
+* Changed a lot of code in the main.
 * Fixed error with /ea
 * Fixed error with /0, /1, and /2
 * Fixed error with spawning cave spider
@@ -90,30 +90,30 @@ v9.6
 * Fixed error with spawning wither
 * Fixed error with spawning witch
 * Fixed error with spawning magma cube
-* Fixed error with spawning ender dragon
+* Fixed error with spawning Ender Dragon
 * Now you can type /sm OR /mob
 
 v9.5: 
 - commands: 62
 + Added /tpto command! Tp to coordinates!
-+ Added /quit command! Type /quit then some words to have a custon quit message!
++ Added /quit command! Type /quit then some words for a custom quit message!
 * Fixed error in /kick.
 * Fixed error in /ban.
 * Fixed error in /tp.
 * Fixed error in /summon
-* Nolonger shows the default quit/exit message when executing /kick, /ban, /kickall, or /quit.
+* No longer shows the default quit/exit message when executing /kick, /ban, /kickall, or /quit.
 
 v9.4: 
 - commands: 60
 + Added /item command! Give yourself any item! And you can specify the amount!
 + Added /give command! Give any player any amount of any item!
-+ Added /hat command! Make what your holding your head!
++ Added /hat command! Make what you're holding your head!
 + Added /mute command! Mute a player from talking!
 + Added /unmute command! Unmutes a player!
 + Added /exp Command!(or /level, or /xp) Give players exp!
 + Added /world command! Teleport between worlds!
 + Added /ping command! Pong!
-+ Added /workbench command!(or /bench) open a workbench without having one!
++ Added /workbench command! (or /bench) Open a workbench without having one!
 * A new file will be created called MutedPlayers.txt
 * Fixed errors.
 * Fixed small bugs.
@@ -127,15 +127,15 @@ v9.3:
 v9.2: 
 - commands: 52
 + Added /home command. Teleport to your home.
-+ Added /sethome command! set your home where your standing.
-+ Added warp command! warp to a specified warp.
++ Added /sethome command! Set your home where you're standing.
++ Added warp command! Warp to a specified warp.
 + Added setwarp command! Create a warp!
-+ Added delwarp commands! delete a specified warp!
-+ Added kickall command! kick everyone except you!
-+ Added kill command! kill a specified player!
-+ Added message on login when there is an update available.
++ Added delwarp command! Delete a specified warp!
++ Added kickall command! Kick everyone except you!
++ Added kill command! Kill a specified player!
++ Added message on login when there's an update available.
 + Added notaro.* permission! Gives you all commands!
-* Now when using /sm mobs will spawn where you are pointing.
+* Now when using /sm, mobs will spawn where you are pointing.
 * Changed Mob code.
 * New file will be created to store warp data.
 * Fixed colors in commands.
@@ -143,50 +143,50 @@ v9.2:
 
 v9.1: 
 - commands: 45
-+ Added /enderchest command! View a players ender chest.
-+ Added /lightning command! Strike lightning where your pointing, or a specified player.
++ Added /enderchest command! View a player's ender chest.
++ Added /lightning command! Strike lightning where you're pointing, or a specified player.
 + Added /info command! Check the info of a player.
-+ Added /who command! see who is online.
-+ Added /updateChecker command. type true or false to enable/disable UpdateChecker.
++ Added /who command! See who is online.
++ Added /updateChecker command. Type true or false to enable/disable UpdateChecker.
 * A new file called UpdateChecker.txt is created.
 * Changed file name in "Hide"
 * Changed file name in "TpBlock"
-* Changed method names in Hide, and TpBlock.
+* Changed method names in Hide and TpBlock.
 * Changed logger name to "Log"
 * Changed name in updateChecker.
 * Changed code in Main.
 * Changed file output from yml to txt
 * Changed file code.
-* Added packaged to organize code.
+* Added packages to organize code.
 
 v9.0: 
 - commands: 41
 * Removed the "By notaro1997" in the version number.
 * Changed code in call classes for "player"
-* Renamed some code, for certain classes.
-* Fixed error when multiple players are hidden.
+* Renamed some code for certain classes.
+* Fixed an error when multiple players are hidden.
 * When being hidden, you will physically be hidden as well.
 * Removed setting the playerListName to "YouAreHidden" when hidden.
 * Changed some code on the Hide class.
-* Now if you are currently hidden when relogging, it will remove the join msg.
-* Changed the HideListner.
+* Now, if you are currently hidden when relogging, it will remove the join msg.
+* Changed the HideListener.
 * Fixed /hide command messages.
 * Fixed colors in chat with teleport.
 * Fixed color in chat with summon.
-* Changed /sm msg when unknown mob is typed.
-* Fixed error when typing /heal, now tells use of the command.
-* Fixed error when typing /say, now tells use of the command.
-* Fixed error when typing /satan, now tells use of the command.
-* Fixed error when typing /unblind, now tells use of the command.
-* Fixed error when typing /blind, now tells use of the command.
-* Fixed error when typing /inv, now tells use of the command.
-* Fixed error when typing /summon, now tells use of the command.
-* Fixed error when typing /tp, now now tells use of the command.
-* Fixed error when typing /name, now tells use of the command.
-* Fixed error when typing /sober, now tells use of the command.
-* Fixed error when typing /lll, now tells use of the command.
-* Fixed error when typing /join, now tells use of the command.
-* Fixed error when typing /leave, now tells use of the command.
+* Changed /sm msg when an unknown mob is typed.
+* Fixed error when typing /heal, now tells how to use the command.
+* Fixed error when typing /say, now tells how to use the command.
+* Fixed error when typing /satan, now tells how to use the command.
+* Fixed error when typing /unblind, now tells how to use the command.
+* Fixed error when typing /blind, now tells how to use the command.
+* Fixed error when typing /inv, now tells how to use the command.
+* Fixed error when typing /summon, now tells how to use the command.
+* Fixed error when typing /tp, now tells how to use the command.
+* Fixed error when typing /name, now tells how to use the command.
+* Fixed error when typing /sober, now tells how to use the command.
+* Fixed error when typing /lll, now tells how to use the command.
+* Fixed error when typing /join, now tells how to use the command.
+* Fixed error when typing /leave, now tells how to use the command.
 * Changed loop in /say
 * Changed loop in /satan
 * Changed loop in /leave
@@ -207,18 +207,18 @@ v8.9: (Not released)
 
 v8.8: 
 - commands: 39
-+ Added /tpblock command. set tpblock to on, or off. type /tpblock staus to see if it is on or off.
-* If you type just /time, or just /tpblock it will tell you your options.
++ Added /tpblock command. Set tpblock to on or off. Type/tpblock status to see if it is on or off.
+* If you type just /time, or just /tpblock, it will tell you your options.
 
 v8.7: 
 - commands: 38
-* Removed player hiding in /invis. now just makes player invisible.
+* Removed player hiding in /invis. Now just makes the player invisible.
 * Removed player being shown again in /vis.
-* Now when typeing /hide your PlayerListName for only you is "YouAreHidden"
-* Now when re-logging if you are hidden, you will remain hidden on your next login.
+* Now when typing/hide your PlayerListName for only you is "YouAreHidden"
+* Now when re-logging, if you are hidden, you will remain hidden on your next login.
 + Now ChatCommands has a file folder where data is stored!
-+ Added /hide command! (Hides your player in the tab menu, ect.)
-+ Added /show command! (Makes your player able to be seen again in the tab menu, ect.)
++ Added /hide command! (Hides your player in the tab menu, etc.)
++ Added /show command! (Makes your player able to be seen again in the tab menu, etc.)
 
 v8.6: 
 - commands: 36
@@ -255,7 +255,7 @@ v8.1:
 * Fixed kick command error.
 * Fixed compatibility error for CB 1.4.4 and 1.4.5
 * Re-built plugin with new constructors.
-* Re-built plugin with new main class format.
+* Rebuilt plugin with new main class format.
 * Removed the (yolo) when banning.
 * Changed the loop in banning/kicking for the reason.
 
@@ -270,10 +270,10 @@ v7.9:
 
 v7.8: 
 - commands: 28
-+ Added the /ban command, supports a reason. Also the ban msg is in color, a picture will be uploaded in the pictures tab.
-+ Added the /kick command, supports a reason. Also the kick msg is in color, a picture will be uploaded in the pictures tab.
++ Added the /ban command, supports a reason. Also, the ban msg is in color; a picture will be uploaded in the pictures tab.
++ Added the /kick command, supports a reason. Also, the kick msg is in color; a picture will be uploaded in the pictures tab.
 + Added the /satan command, same as the god command, except with satan speaking.
 
 v7.7: 
 - commands: 26
-+ Now when setting a new spawn point or teleporting to spawn it will tell you the name of the world you are in.
++ Now, when setting a new spawn point or teleporting to spawn, it will tell you the name of the world you are in.
