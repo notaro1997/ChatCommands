@@ -15,7 +15,6 @@ public class UpdateChecker {
 	private String version;
 	private String link;
 	
-	@SuppressWarnings("deprecation")
 	public UpdateChecker(ChatCommands plugin, String url){
 		this.plugin = plugin;
 

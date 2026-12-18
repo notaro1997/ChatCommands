@@ -1,7 +1,6 @@
 package notaro.chatcommands.commands;
 
 import notaro.chatcommands.ChatCommands;
-
 import org.bukkit.Bukkit;
 import org.bukkit.ChatColor;
 import org.bukkit.command.Command;
