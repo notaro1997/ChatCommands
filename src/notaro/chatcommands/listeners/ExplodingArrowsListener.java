@@ -2,7 +2,6 @@ package notaro.chatcommands.listeners;
 
 import notaro.chatcommands.ChatCommands;
 
-import org.bukkit.Material;
 import org.bukkit.entity.Arrow;
 import org.bukkit.entity.Entity;
 import org.bukkit.entity.Player;
