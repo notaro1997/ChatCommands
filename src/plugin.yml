@@ -2,7 +2,7 @@ name: ChatCommands
 version: 11.0
 main: notaro.chatcommands.ChatCommands
 website: http://dev.bukkit.org/server-mods/chatcommands/
-author: notaro1997
+author: Joseph A. Notaro (notaro1997)
 loadbefore: [Essentials, WorldEdit, CommandBook]
 commands:
     leave:
